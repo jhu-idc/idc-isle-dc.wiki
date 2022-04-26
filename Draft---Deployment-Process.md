@@ -7,6 +7,7 @@ Changes are promoted: **Dev** â†’ [Test](https://test.digital.library.jhu.edu) â
 1. Create a tag using the [Semantic Versioning](https://semver.org) starting with "v."
 1. Draft a release with the same name as the version.
 1. [Create an OPs ticket](https://jhulibraries.atlassian.net/secure/CreateIssue.jspa?issuetype=3&pid=10500) to deploy the release.
+1. Follow up with a comment in the [#idc](https://jhulibraries.slack.com/messages/idc/details) channel
 
-
+Once deployment is complete 
 Logs are exported to [Greylog](https://graylog.idc-kubernetes.cloud.library.jhu.edu:9000)
