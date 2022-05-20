@@ -1,4 +1,6 @@
-<< Rough Draft >> Using the [DRCC dev to LAG maintenance: Documentation round up](https://docs.google.com/document/d/1hOvKklBPRE7yPs2cWVry2qhr4iejD1Hz3On79EQ7zn8) and discussions from a OPs/Application developer meeting.
+Current Version: [JHU Libraries Atlassian / wiki / Development Workflow](https://jhulibraries.atlassian.net/wiki/spaces/IDC/pages/1817837595/Development+Workflow)
+
+Using the [DRCC dev to LAG maintenance: Documentation round up](https://docs.google.com/document/d/1hOvKklBPRE7yPs2cWVry2qhr4iejD1Hz3On79EQ7zn8) and discussions from a OPs/Application developer meeting.
 
 Changes are promoted: **Dev** → [Test](https://test.digital.library.jhu.edu) → [Stage](https://stage.digital.library.jhu.edu) → [Prod](https://digital.library.jhu.edu) & [Sandbox](https://sandbox.digital.library.jhu.edu)
 
