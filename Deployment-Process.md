@@ -4,7 +4,9 @@ Using the [DRCC dev to LAG maintenance: Documentation round up](https://docs.goo
 
 Changes are promoted: **Dev** → [Test](https://test.digital.library.jhu.edu) → [Stage](https://stage.digital.library.jhu.edu) → [Prod](https://digital.library.jhu.edu) & [Sandbox](https://sandbox.digital.library.jhu.edu)
 
+
 1. Merge in dependency repos' pull requests ([idc-ui-theme](https://github.com/jhu-idc/idc-ui-theme), ...)
+  1. Merge in changes from `docker-compose exec -T drupal with-contenv bash -lc "composer update jhu-idc/*"`
 1. Merge in any [idc-isle-dc](https://github.com/jhu-idc/idc-isle-dc/pulls) pending pull requests needed for the release.
 1. Create a [new tag](https://github.com/jhu-idc/idc-isle-dc/releases/new) using the [Semantic Versioning](https://semver.org) starting with "v."
 1. Draft a release with the same name as the version.
