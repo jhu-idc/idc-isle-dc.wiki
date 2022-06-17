@@ -32,3 +32,5 @@ t.takeScreenshot({ "path": "./screenshots", "fullPage": true });
 t.debug();
 
 ```
+
+## To manually run migrations
