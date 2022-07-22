@@ -14,7 +14,7 @@ sudo systemctl restart docker
 ```
 
 ## Docker Reset
-**WARNING!!!** This will kill all docker storage and anything container including containers not related to this repo. **EVERYTHING** and I mean literally everything related to Docker. DO NOT USE ON A PRODUCTION SITE.
+**WARNING!!!** This will kill all docker storage and anything container including containers not related to this repo. **EVERYTHING** and I mean literally everything related to Docker. **DO NOT USE ON A PRODUCTION SITE**.
 ```shell
 docker kill $(docker ps -q) ; docker rm $(docker ps -a -q) ; docker rmi $(docker images -q) ; docker system prune --volumes -a -f ; docker network prune -f && docker network create gateway
 ```
