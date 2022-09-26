@@ -18,3 +18,8 @@ sudo systemctl restart docker
 ```shell
 docker kill $(docker ps -q) ; docker rm $(docker ps -a -q) ; docker rmi $(docker images -q) ; docker system prune --volumes -a -f ; docker network prune -f && docker network create gateway
 ```
+
+## Failure after pushing to a pull request
+Check locally with `make static-docker-compose.yml up`, you can add `-d` after _make_ (`make -d static-dock...`) to run in debug mode.
+
+The root directory is 
